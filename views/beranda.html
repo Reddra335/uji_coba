@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Beranda</title>
+</head>
+
+<body>
+    <h2>Selamat datang, {{.Email}}!</h2>
+    <p>User ID: {{.UserID}}</p>
+    <form action="/logout" method="post">
+        <button type="submit">Logout</button>
+    </form>
+</body>
+
+</html>
